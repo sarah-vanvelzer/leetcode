@@ -47,8 +47,8 @@ Each solution file starts with a short note:
 | Matrix              | 0      | 4     |
 | String              | 4      | 10    |
 | Tree                | 0      | 14    |
-| Heap                | 1      | 3     |
-| **Total**           | **12** | **75**|
+| Heap                | 2      | 3     |
+| **Total**           | **13** | **75**|
 
 ## Approach
 
