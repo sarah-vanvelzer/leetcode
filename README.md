@@ -53,5 +53,5 @@ Each solution file starts with a short note:
 ## Approach
 
 - Timebox each problem to ~30 minutes before reading a solution
-- Re-solve problems marked "Revisit" a week later without looking
+- Re-solve problems marked "revisit" a week later without looking
 - Always write my own test cases, including edge cases (empty input, duplicates, negatives)
