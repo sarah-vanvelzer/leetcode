@@ -38,17 +38,17 @@ Each solution file starts with a short note:
 
 | Category            | Solved | Total |
 |---------------------|:------:|:-----:|
-| Array               | 5\6      | 10    |
+| Array               | 6      | 10    |
 | Binary              | 0      | 5     |
 | Dynamic Programming | 0      | 11    |
 | Graph               | 1      | 8     |
 | Interval            | 0      | 5     |
-| Linked List         | 0      | 5     |
+| Linked List         | 1      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 4      | 10    |
 | Tree                | 0      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **13** | **75**|
+| **Total**           | **14** | **75**|
 
 ## Approach
 
