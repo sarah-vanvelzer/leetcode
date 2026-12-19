@@ -40,7 +40,7 @@ Each solution file starts with a short note:
 |---------------------|:------:|:-----:|
 | Array               | 8      | 10    |
 | Binary              | 2      | 5     |
-| Dynamic Programming | 0      | 11    |
+| Dynamic Programming | 1      | 11    |
 | Graph               | 1      | 8     |
 | Interval            | 0      | 5     |
 | Linked List         | 3      | 5     |
@@ -48,7 +48,7 @@ Each solution file starts with a short note:
 | String              | 6      | 10    |
 | Tree                | 0      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **22** | **75**|
+| **Total**           | **23** | **75**|
 
 ## Approach
 
