@@ -43,12 +43,12 @@ Each solution file starts with a short note:
 | Dynamic Programming | 0      | 11    |
 | Graph               | 1      | 8     |
 | Interval            | 0      | 5     |
-| Linked List         | 2      | 5     |
+| Linked List         | 3      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 6      | 10    |
 | Tree                | 0      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **21** | **75**|
+| **Total**           | **22** | **75**|
 
 ## Approach
 
