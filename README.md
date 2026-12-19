@@ -45,10 +45,10 @@ Each solution file starts with a short note:
 | Interval            | 0      | 5     |
 | Linked List         | 1      | 5     |
 | Matrix              | 0      | 4     |
-| String              | 5      | 10    |
+| String              | 6      | 10    |
 | Tree                | 0      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **17** | **75**|
+| **Total**           | **18** | **75**|
 
 ## Approach
 
