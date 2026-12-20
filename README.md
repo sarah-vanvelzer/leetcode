@@ -38,7 +38,7 @@ Each solution file starts with a short note:
 
 | Category            | Solved | Total |
 |---------------------|:------:|:-----:|
-| Array               | 8      | 10    |
+| Array               | 9      | 10    |
 | Binary              | 2      | 5     |
 | Dynamic Programming | 1      | 11    |
 | Graph               | 1      | 8     |
@@ -48,7 +48,7 @@ Each solution file starts with a short note:
 | String              | 6      | 10    |
 | Tree                | 0      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **24** | **75**|
+| **Total**           | **25** | **75**|
 
 ## Approach
 
