@@ -43,7 +43,7 @@ Each solution file starts with a short note:
 | Dynamic Programming | 1      | 11    |
 | Graph               | 1      | 8     |
 | Interval            | 1      | 5     |
-| Linked List         | 3      | 5     |
+| Linked List         | 4      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 6      | 10    |
 | Tree                | 0      | 14    |
