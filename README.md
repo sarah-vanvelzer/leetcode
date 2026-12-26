@@ -46,9 +46,9 @@ Each solution file starts with a short note:
 | Linked List         | 5      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 6      | 10    |
-| Tree                | 2      | 14    |
+| Tree                | 3      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **29** | **75**|
+| **Total**           | **30** | **75**|
 
 ## Approach
 
