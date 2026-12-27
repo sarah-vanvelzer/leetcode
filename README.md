@@ -42,13 +42,13 @@ Each solution file starts with a short note:
 | Binary              | 2      | 5     |
 | Dynamic Programming | 1      | 11    |
 | Graph               | 1      | 8     |
-| Interval            | 1      | 5     |
+| Interval            | 2      | 5     |
 | Linked List         | 5      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 6      | 10    |
 | Tree                | 5      | 14    |
 | Heap                | 2      | 3     |
-| **Total**           | **32** | **75**|
+| **Total**           | **33** | **75**|
 
 ## Approach
 
