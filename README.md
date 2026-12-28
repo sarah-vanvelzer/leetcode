@@ -42,7 +42,7 @@ Each solution file starts with a short note:
 | Binary              | 2      | 5     |
 | Dynamic Programming | 1      | 11    |
 | Graph               | 1      | 8     |
-| Interval            | 2      | 5     |
+| Interval            | 3      | 5     |
 | Linked List         | 5      | 5     |
 | Matrix              | 0      | 4     |
 | String              | 8      | 10    |
